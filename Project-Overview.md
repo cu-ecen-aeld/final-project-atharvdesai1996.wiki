@@ -48,4 +48,4 @@ Application code will be hosted in in a repository at https://github.com/cu-ecen
 3. Rucha Borwankar --> UART communication between TIVA and Beaglebone, FreeRTOS development, Ultrasonic sensor and motor interfacing, implementing feedback system
 
 # Schedule Page
-TBD: Include link to shared schedule wiki page below.
+[Schedule](https://github.com/cu-ecen-5013/final-project-atharvdesai1996/wiki/Schedule)
