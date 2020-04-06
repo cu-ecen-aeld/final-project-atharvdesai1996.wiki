@@ -1,6 +1,6 @@
 
 # Overview
-The primary motive of our project 'Secure My Car' is to develop a data acquisition system on the client side ensuring car safety and security and send this acquired data from the two TIVA clients on the Beaglebone Black multithreaded server. The server will receive the sensor data and log this data on the third Beaglebone Black client. The TIVA clients will be interfaced with the BEaglebone server using UART serial communication. The third Beaglebone client handling the data logging system will communicate with Beaglebone server using server-client socket communication. 
+The primary motive of our project 'Secure My Car' is to develop a data acquisition system on the client side ensuring car safety and security and send this acquired data from the two TIVA clients on the Beaglebone Black multithreaded server. The server will receive the sensor data and log this data on the third Beaglebone Black client. The TIVA clients will be interfaced with the Beaglebone server using UART serial communication. The third Beaglebone client handling the data logging system will communicate with Beaglebone server using server-client socket communication. 
 
 
 # Target Build System
