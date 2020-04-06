@@ -24,6 +24,6 @@ Please use these status icons for the status column:
 | Sprint 2     | :red_circle:       | Aaksha               | [Majority of Multithreaded server on Beaglebone, UART setup Beaglebone] |
 | Sprint 2     | :red_circle:       | Atharv               | [Majority of Logging system Client on Beaglebone, UART setup TIVA] |
 | Sprint 2     | :red_circle:       | Rucha                | [FreeRTOS development, ultrasonic sensor and motor interfacing] |
-| Sprint 2     | :red_circle:       | Aaksha               | [Interfacing Sensor 1 on TIVA and integration] |
-| Sprint 2     | :red_circle:       | Atharv               | [Interfacing Sensor 2 on TIVA and integration] |
+| Sprint 3     | :red_circle:       | Aaksha               | [Interfacing Sensor 1 on TIVA and integration] |
+| Sprint 3     | :red_circle:       | Atharv               | [Interfacing Sensor 2 on TIVA and integration] |
 | Sprint 3     | :red_circle:       | Rucha                | [Implementing feedback system and integration]  |
