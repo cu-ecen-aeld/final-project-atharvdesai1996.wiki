@@ -15,10 +15,11 @@ We are using Buildroot Build System.
 
 
 # Open Source Projects Used
-N/A
+FreeRTOS for TIVA Client
 
 # Previously Discussed Content
 1. Aesdsocket server code for developing multithreaded Beaglebone server 
+2. Buildroot 
 
 # New Content
 We have planned to implement the following tasks:
