@@ -26,8 +26,8 @@ FreeRTOS for TIVA Client
 We have planned to implement the following tasks:
 1. Server-client socket communication between Beaglebone server and client.
 2. Multithreaded server implementation and UART communication with TIVA client.
-3. TIVA clients interfacing with sensors like Ultrasonic distance sensor (HC-SR04), Gas Leak Sensor (MQ -7), Fingerprint sensor (GT-521F32), Temperature Sensor (TMP - 102) 
-   (Depending on availability of sensors)
+3. TIVA clients interfacing with sensors like Ultrasonic distance sensor (HC-SR04), Gas Leak Sensor (MQ -7), Fingerprint sensor (GT-521F32), Temperature Sensor (TMP - 102)
+   (Any 3 depending on the availability of sensors)
 4. FreeRTOS on TIVA board to interface sensors
 5. Data Logging system on Beaglebone client 
 
