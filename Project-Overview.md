@@ -9,7 +9,7 @@ We are using Buildroot Build System.
 
 # Hardware Platform
 1. Beaglebone Black - 2  (One for client and one for server)
-2. TIVA             - 1/2  (One/Two clients as per availability of the board)
+2. TIVA             - 2  (One/Two clients as per availability of the board)
 
  [Supported Hardware](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki/Supported-Hardware).
 
@@ -25,7 +25,7 @@ FreeRTOS for TIVA Client
 We have planned to implement the following tasks:
 1. Server-client socket communication between Beaglebone server and client.
 2. Multithreaded server implementation and UART communication with TIVA client.
-3. TIVA client interfacing with sensors like Ultrasonic distance sensor (HC-SR04), Gas Leak Sensor (MQ -7), Fingerprint sensor (GT-521F32), Temperature Sensor (TMP - 102) 
+3. TIVA clients interfacing with sensors like Ultrasonic distance sensor (HC-SR04), Gas Leak Sensor (MQ -7), Fingerprint sensor (GT-521F32), Temperature Sensor (TMP - 102) 
    (Depending on availability of sensors)
 4. FreeRTOS on TIVA board to interface sensors
 5. Data Logging system on Beaglebone client 
