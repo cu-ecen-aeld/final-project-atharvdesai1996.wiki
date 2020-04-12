@@ -17,6 +17,7 @@ We are using Buildroot Build System.
 
 # Open Source Projects Used
 FreeRTOS for TIVA Client
+Enabling UART on BeagleBone Black -https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki/Enabling-UART-on-BeagleBone-Black
 
 # Previously Discussed Content
 1. Aesdsocket server code for developing multithreaded Beaglebone server 
