@@ -17,7 +17,7 @@ Please use these status icons for the status column:
 ## Project Backlog
 | Target Milestone | Status             | Owner            | Issue Link       |
 | ---------------- | -------------      | ---------------- | ---------------- |
-| Sprint 1     | :heavy_check_mark:  | Aaksha,Atharv        | [Buildroot Environment Setup by Atharv](https://github.com/cu-ecen-5013/final-project-atharvdesai1996/issues/1#issue-594754699) |
+| Sprint 1     | :heavy_check_mark:  | Atharv, Aaksha        | [Buildroot Environment Setup by Atharv](https://github.com/cu-ecen-5013/final-project-atharvdesai1996/issues/1#issue-594754699) |
 |              |                     |                      | [Buildroot Environment Setup by Aaksha](https://github.com/cu-ecen-5013/final-project-aakshajaywant/issues/1#issue-598404212)|
 | Sprint 1     | :heavy_plus_sign:  | Aaksha               | [Figuring out sensor 1 connections on TIVA client 1](https://github.com/cu-ecen-5013/final-project-aakshajaywant/issues/2#issue-598404955) |
 | Sprint 1     | :heavy_plus_sign:  | Atharv               | [Figuring out sensor 2 connections on TIVA client 1](https://github.com/cu-ecen-5013/final-project-atharvdesai1996/issues/3#issue-594756201) |
