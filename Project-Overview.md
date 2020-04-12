@@ -9,7 +9,7 @@ We are using Buildroot Build System.
 
 # Hardware Platform
 1. Beaglebone Black - 2  (One for client and one for server)
-2. TIVA             - 2  (One/Two clients as per availability of the board)
+2. TIVA             - 1 or 2  (One/Two clients as per availability of the board)
 
  [Supported Hardware](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki/Supported-Hardware).
 
