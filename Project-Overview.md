@@ -2,7 +2,7 @@
 # Overview
 The primary motive of our project 'Secure My Car' is to develop a data acquisition system on the client side ensuring car safety and security and send this acquired data from the two TIVA clients on the Beaglebone Black multithreaded server. The server will receive the sensor data and log this data on the third Beaglebone Black client. The TIVA clients will be interfaced with the Beaglebone server using UART serial communication. The third Beaglebone client handling the data logging system will communicate with Beaglebone server using server-client socket communication. 
 
-![Block Diagram](https://github.com/cu-ecen-5013/final-project-atharvdesai1996/blob/master/Aesd_project/block_diag.png)
+![Block Diagram](https://github.com/cu-ecen-5013/final-project-atharvdesai1996/blob/master/Aesd_project/BD.png)
 
 # Target Build System
 We are using Buildroot Build System.
@@ -46,8 +46,8 @@ Application code will be hosted in in a repository at https://github.com/cu-ecen
 
 ## Team project members:
 
-1. Aaksha Jaywant  --> Multithreaded server on Beaglebone, Partial Buildroot setup on a BeagleBone, Sensor interfacing on one TIVA client, UART setup on Beaglebone server
-2. Atharv Desai    --> Logging system Client on Beaglebone, Partial Buildroot setup on a BeagleBone, Sensor interfacing on one TIVA client, UART setup on TIVA client
+1. Aaksha Jaywant  --> Multithreaded server on Beaglebone, Partial Buildroot setup on a BeagleBone, Sensor interfacing on one TIVA client
+2. Atharv Desai    --> Logging system Client on Beaglebone, Partial Buildroot setup on a BeagleBone, Sensor interfacing on one TIVA client
 3. Rucha Borwankar --> UART communication between TIVA and Beaglebone, FreeRTOS development, Ultrasonic sensor and motor interfacing, implementing feedback system
 
 # Schedule Page
