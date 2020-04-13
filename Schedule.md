@@ -22,9 +22,9 @@ Please use these status icons for the status column:
 | Sprint 1  | :heavy_check_mark:  | Aaksha               | [Figuring out sensor 1 connections on TIVA client 1](https://github.com/cu-ecen-5013/final-project-aakshajaywant/issues/2#issue-598404955) |
 | Sprint 1  | :heavy_check_mark:  | Atharv               | [Figuring out sensor 2 connections on TIVA client 1](https://github.com/cu-ecen-5013/final-project-atharvdesai1996/issues/3#issue-594756201) |
 | Sprint 1  | :heavy_plus_sign:  | Rucha                | [UART communication between TIVA and Beaglebone Black](https://github.com/cu-ecen-5013/final-project-ruchaborwankar/issues/1) |
-| Sprint 2  |  :x:               |   Aaksha                   | [Establishing Socket Server on Beaglebone](https://github.com/cu-ecen-5013/final-project-aakshajaywant/issues/3#issue-598669894)|
-|           |   :red_circle:     |                           | [Establishing communication between Server and Client](https://github.com/cu-ecen-5013/final-project-aakshajaywant/issues/4#issue-598670588) |
-|           |  :heavy_plus_sign: |                           | [Acquiring temperature sensor output which is interfaced with TIVA](https://github.com/cu-ecen-5013/final-project-aakshajaywant/issues/5#issue-598671369) |
+| Sprint 2  |  :x:               |   Aaksha              | [Establishing Socket Server on Beaglebone](https://github.com/cu-ecen-5013/final-project-aakshajaywant/issues/3#issue-598669894)|
+|           |   :red_circle:     |    Aaksha / Atharv    | [Establishing communication between Server and Client](https://github.com/cu-ecen-5013/final-project-aakshajaywant/issues/4#issue-598670588) |
+|           |  :heavy_plus_sign: |    Aaksha             | [Acquiring temperature sensor output which is interfaced with TIVA](https://github.com/cu-ecen-5013/final-project-aakshajaywant/issues/5#issue-598671369) |
 | Sprint 2  | :heavy_plus_sign:  | Rucha                | [UART setup between Tiva and Beaglebone Continued](https://github.com/cu-ecen-5013/final-project-ruchaborwankar/issues/2#issue-598637992)|
 | Sprint 2  | :heavy_plus_sign:  | Rucha                | [Interfacing Ultrasonic Sensor and Motor on Tiva Board](https://github.com/cu-ecen-5013/final-project-ruchaborwankar/issues/3#issue-598659838)|
 | Sprint 2  | :heavy_plus_sign:  | Rucha                | [Implementing Message queue FreeRTOS](https://github.com/cu-ecen-5013/final-project-ruchaborwankar/issues/4)|
