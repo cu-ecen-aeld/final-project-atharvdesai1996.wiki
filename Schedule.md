@@ -22,6 +22,7 @@ Please use these status icons for the status column:
 | Sprint 1     | :heavy_check_mark:  | Aaksha               | [Figuring out sensor 1 connections on TIVA client 1](https://github.com/cu-ecen-5013/final-project-aakshajaywant/issues/2#issue-598404955) |
 | Sprint 1     | :heavy_plus_sign:  | Atharv               | [Figuring out sensor 2 connections on TIVA client 1](https://github.com/cu-ecen-5013/final-project-atharvdesai1996/issues/3#issue-594756201) |
 | Sprint 1     | :heavy_plus_sign:  | Rucha                | [UART communication between TIVA and Beaglebone Black](https://github.com/cu-ecen-5013/final-project-ruchaborwankar/issues/1) |
+| Sprint 2     | :heavy_plus_sign:  | Rucha                | [UART setup between 
 |              | :red_circle:       | Aaksha               | [Interfacing Sensor 1 on TIVA and integration] |
 |              | :red_circle:       | Atharv               | [Interfacing Sensor 2 on TIVA and integration] |
 |              | :red_circle:       | Rucha                | [Implementing feedback system and integration]  |
