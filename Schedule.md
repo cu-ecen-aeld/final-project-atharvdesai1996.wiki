@@ -27,8 +27,6 @@ Please use these status icons for the status column:
 |           |  :heavy_plus_sign: |                           | [Acquiring temperature sensor output which is interfaced with TIVA](https://github.com/cu-ecen-5013/final-project-aakshajaywant/issues/5#issue-598671369) |
 | Sprint 2  | :heavy_plus_sign:  | Rucha                | [UART setup between Tiva and Beaglebone Continued](https://github.com/cu-ecen-5013/final-project-ruchaborwankar/issues/2#issue-598637992)|
 | Sprint 2  | :heavy_plus_sign:  | Rucha                | [Interfacing Ultrasonic Sensor and Motor on Tiva Board](https://github.com/cu-ecen-5013/final-project-ruchaborwankar/issues/3#issue-598659838)|
-| Sprint 2  | :heavy_plus_sign:  | Rucha                | [Implementing Message Queue FreeRTOS]
-(https://github.com/cu-ecen-5013/final-project-ruchaborwankar/issues/4)|
 |           | :red_circle:       | Aaksha               | [Interfacing Sensor 1 on TIVA and integration] |
 |           | :red_circle:       | Atharv               | [Interfacing Sensor 2 on TIVA and integration] |
 |           | :red_circle:       | Rucha                | [Implementing feedback system and integration]  |
