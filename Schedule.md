@@ -21,7 +21,7 @@ Please use these status icons for the status column:
 |           |                     |                      | [Buildroot Environment Setup by Aaksha](https://github.com/cu-ecen-5013/final-project-aakshajaywant/issues/1#issue-598404212)|
 | Sprint 1  | :heavy_check_mark:  | Aaksha               | [Figuring out sensor 1 connections on TIVA client 1](https://github.com/cu-ecen-5013/final-project-aakshajaywant/issues/2#issue-598404955) |
 | Sprint 1  | :heavy_check_mark:  | Atharv               | [Figuring out sensor 2 connections on TIVA client 1](https://github.com/cu-ecen-5013/final-project-atharvdesai1996/issues/3#issue-594756201) |
-| Sprint 1  | :heavy_plus_sign:  | Rucha                | [UART communication between TIVA and Beaglebone Black](https://github.com/cu-ecen-5013/final-project-ruchaborwankar/issues/1) |
+| Sprint 1  | :heavy_plus_sign:  | Rucha                | [UART setup TIVA and Beaglebone Black](https://github.com/cu-ecen-5013/final-project-ruchaborwankar/issues/1) |
 | Sprint 2  |   :red_circle:     |    Aaksha, Atharv    | [Establishing communication between Server and Client](https://github.com/cu-ecen-5013/final-project-aakshajaywant/issues/4#issue-598670588) |
 | Sprint 2  |  :x:               |   Aaksha              | [Establishing Socket Server on Beaglebone](https://github.com/cu-ecen-5013/final-project-aakshajaywant/issues/3#issue-598669894)|
 | Sprint 2  |  :heavy_plus_sign: |    Aaksha             | [Acquiring temperature sensor output which is interfaced with TIVA](https://github.com/cu-ecen-5013/final-project-aakshajaywant/issues/5#issue-598671369) |
