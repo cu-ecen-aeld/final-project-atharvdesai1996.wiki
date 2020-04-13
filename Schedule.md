@@ -17,18 +17,18 @@ Please use these status icons for the status column:
 ## Project Backlog
 | Target Milestone | Status             | Owner            | Issue Link       |
 | ---------------- | -------------      | ---------------- | ---------------- |
-| Sprint 1     | :heavy_check_mark:  | Atharv, Aaksha        | [Buildroot Environment Setup by Atharv](https://github.com/cu-ecen-5013/final-project-atharvdesai1996/issues/1#issue-594754699) |
-|              |                     |                      | [Buildroot Environment Setup by Aaksha](https://github.com/cu-ecen-5013/final-project-aakshajaywant/issues/1#issue-598404212)|
-| Sprint 1     | :heavy_check_mark:  | Aaksha               | [Figuring out sensor 1 connections on TIVA client 1](https://github.com/cu-ecen-5013/final-project-aakshajaywant/issues/2#issue-598404955) |
-| Sprint 1     | :heavy_check_mark:  | Atharv               | [Figuring out sensor 2 connections on TIVA client 1](https://github.com/cu-ecen-5013/final-project-atharvdesai1996/issues/3#issue-594756201) |
-| Sprint 1     | :heavy_plus_sign:  | Rucha                | [UART communication between TIVA and Beaglebone Black](https://github.com/cu-ecen-5013/final-project-ruchaborwankar/issues/1) |
-| Sprint 2     |  :x:               |   Aaksha                   | [Establishing Socket Server on Beaglebone](https://github.com/cu-ecen-5013/final-project-aakshajaywant/issues/3#issue-598669894)|
-|              |   :red_circle:     |                           | [Establishing communication between Server and Client](https://github.com/cu-ecen-5013/final-project-aakshajaywant/issues/4#issue-598670588) |
-|              |  :heavy_plus_sign: |                           | [Acquiring temperature sensor output which is interfaced with TIVA](https://github.com/cu-ecen-5013/final-project-aakshajaywant/issues/5#issue-598671369) |
-| Sprint 2     | :heavy_plus_sign:  | Rucha                | [UART setup between Tiva and Beaglebone Continued](https://github.com/cu-ecen-5013/final-project-ruchaborwankar/issues/2#issue-598637992)|
-| Sprint 2     | :heavy_plus_sign:  | Rucha                | [Interfacing Ultrasonic Sensor and Motor on Tiva Board](https://github.com/cu-ecen-5013/final-project-ruchaborwankar/issues/3#issue-598659838)|
-| Sprint 2     | :heavy_plus_sign:  | Rucha                | [Implement message queues]
+| Sprint 1  | :heavy_check_mark:  | Atharv, Aaksha        | [Buildroot Environment Setup by Atharv](https://github.com/cu-ecen-5013/final-project-atharvdesai1996/issues/1#issue-594754699) |
+|           |                     |                      | [Buildroot Environment Setup by Aaksha](https://github.com/cu-ecen-5013/final-project-aakshajaywant/issues/1#issue-598404212)|
+| Sprint 1  | :heavy_check_mark:  | Aaksha               | [Figuring out sensor 1 connections on TIVA client 1](https://github.com/cu-ecen-5013/final-project-aakshajaywant/issues/2#issue-598404955) |
+| Sprint 1  | :heavy_check_mark:  | Atharv               | [Figuring out sensor 2 connections on TIVA client 1](https://github.com/cu-ecen-5013/final-project-atharvdesai1996/issues/3#issue-594756201) |
+| Sprint 1  | :heavy_plus_sign:  | Rucha                | [UART communication between TIVA and Beaglebone Black](https://github.com/cu-ecen-5013/final-project-ruchaborwankar/issues/1) |
+| Sprint 2  |  :x:               |   Aaksha                   | [Establishing Socket Server on Beaglebone](https://github.com/cu-ecen-5013/final-project-aakshajaywant/issues/3#issue-598669894)|
+|           |   :red_circle:     |                           | [Establishing communication between Server and Client](https://github.com/cu-ecen-5013/final-project-aakshajaywant/issues/4#issue-598670588) |
+|           |  :heavy_plus_sign: |                           | [Acquiring temperature sensor output which is interfaced with TIVA](https://github.com/cu-ecen-5013/final-project-aakshajaywant/issues/5#issue-598671369) |
+| Sprint 2  | :heavy_plus_sign:  | Rucha                | [UART setup between Tiva and Beaglebone Continued](https://github.com/cu-ecen-5013/final-project-ruchaborwankar/issues/2#issue-598637992)|
+| Sprint 2  | :heavy_plus_sign:  | Rucha                | [Interfacing Ultrasonic Sensor and Motor on Tiva Board](https://github.com/cu-ecen-5013/final-project-ruchaborwankar/issues/3#issue-598659838)|
+| Sprint 2  | :heavy_plus_sign:  | Rucha                | [Implement message queues]
 (https://github.com/cu-ecen-5013/final-project-ruchaborwankar/issues/3#issue-598659838)|
-|              | :red_circle:       | Aaksha               | [Interfacing Sensor 1 on TIVA and integration] |
-|              | :red_circle:       | Atharv               | [Interfacing Sensor 2 on TIVA and integration] |
-|              | :red_circle:       | Rucha                | [Implementing feedback system and integration]  |
+|           | :red_circle:       | Aaksha               | [Interfacing Sensor 1 on TIVA and integration] |
+|           | :red_circle:       | Atharv               | [Interfacing Sensor 2 on TIVA and integration] |
+|           | :red_circle:       | Rucha                | [Implementing feedback system and integration]  |
