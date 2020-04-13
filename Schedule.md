@@ -26,6 +26,7 @@ Please use these status icons for the status column:
 | Sprint 2  |  :x:               |   Aaksha              | [Establishing Socket Server on Beaglebone](https://github.com/cu-ecen-5013/final-project-aakshajaywant/issues/3#issue-598669894)|
 | Sprint 2  |  :heavy_plus_sign: |    Aaksha             | [Acquiring temperature sensor output which is interfaced with TIVA](https://github.com/cu-ecen-5013/final-project-aakshajaywant/issues/5#issue-598671369) |
 | Sprint 2  |  :heavy_plus_sign: |    Atharv             | [Completing the Fingerprint sensor working by Car owner's Fingerprint Identification & Matching](https://github.com/cu-ecen-5013/final-project-atharvdesai1996/issues/5#issue-598675081) |
+| Sprint 2  | :heavy_plus_sign:  |    Atharv             | [Developing Socket Client code on BeagleBone Black ](https://github.com/cu-ecen-5013/final-project-atharvdesai1996/issues/6#issue-598677103) |
 | Sprint 2  | :heavy_plus_sign:  | Rucha                | [UART communication between Tiva and Beaglebone](https://github.com/cu-ecen-5013/final-project-ruchaborwankar/issues/2#issue-598637992)|
 | Sprint 2  | :heavy_plus_sign:  | Rucha                | [Interfacing Ultrasonic Sensor and Motor on Tiva Board](https://github.com/cu-ecen-5013/final-project-ruchaborwankar/issues/3#issue-598659838)|
 | Sprint 2  | :heavy_plus_sign:  | Rucha                | [Implementing Message queue FreeRTOS](https://github.com/cu-ecen-5013/final-project-ruchaborwankar/issues/4)|
