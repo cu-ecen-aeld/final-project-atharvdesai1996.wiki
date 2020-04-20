@@ -35,4 +35,4 @@ Please use these status icons for the status column:
 | Sprint 3  | :red_circle:       | Aaksha               | [Multithreaded application to receive data from UART](https://github.com/cu-ecen-5013/final-project-aakshajaywant/issues/6#issue-602874512) |
 | Sprint 3  | :red_circle:       | Aaksha               | [Integration of the project](https://github.com/cu-ecen-5013/final-project-aakshajaywant/issues/7#issue-602876208) |
 |           | :red_circle:       | Atharv               | [Interfacing Sensor 2 on TIVA and integration] |
-| Sprint 3  | :heavy_plus_sign:   | Rucha                | [Integrating and forming the client side on Tiva board](https://github.com/cu-ecen-5013/final-project-ruchaborwankar/issues/5) |
+| Sprint 3  | :heavy_plus_sign:   | Rucha                | [Integrating and forming communication and message framework on Tiva board](https://github.com/cu-ecen-5013/final-project-ruchaborwankar/issues/5) |
