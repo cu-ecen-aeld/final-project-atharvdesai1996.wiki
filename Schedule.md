@@ -31,6 +31,6 @@ Please use these status icons for the status column:
 | Sprint 2  | :heavy_plus_sign:  | Rucha                | [Interfacing Ultrasonic Sensor and Motor on Tiva Board](https://github.com/cu-ecen-5013/final-project-ruchaborwankar/issues/3#issue-598659838)|
 | Sprint 2  | :heavy_check_mark:  | Rucha                | [Implementing Message queue FreeRTOS](https://github.com/cu-ecen-5013/final-project-ruchaborwankar/issues/4)|
 | Sprint 3  | :heavy_plus_sign:  | Aaksha               | [Multithreaded application to receive data from UART](https://github.com/cu-ecen-5013/final-project-aakshajaywant/issues/6#issue-602874512) |
-| Sprint 3  | :x:                | Aaksha               | [Integration of the project](https://github.com/cu-ecen-5013/final-project-aakshajaywant/issues/7#issue-602876208) |
+| Sprint 3  | :red_circle:       | Aaksha               | [Integration of the project](https://github.com/cu-ecen-5013/final-project-aakshajaywant/issues/7#issue-602876208) |
 |           | :red_circle:       | Atharv               | [Interfacing Sensor 2 on TIVA and integration] |
 |           | :red_circle:       | Rucha                | [Implementing feedback system and integration]  |
