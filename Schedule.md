@@ -33,6 +33,7 @@ Please use these status icons for the status column:
 | Sprint 2  | :heavy_check_mark:  | Rucha                | [Implementing Message queue FreeRTOS](https://github.com/cu-ecen-5013/final-project-ruchaborwankar/issues/4)|
 | Sprint 3  | :heavy_plus_sign:  | Aaksha               | [Write code for Tiva UART for sending TMP102 data to Beaglebone UART](https://github.com/cu-ecen-5013/final-project-aakshajaywant/issues/8#issue-602886168) |
 | Sprint 3  | :red_circle:       | Aaksha               | [Multithreaded application to receive data from UART](https://github.com/cu-ecen-5013/final-project-aakshajaywant/issues/6#issue-602874512) |
+| Sprint 3  | :heavy_check_mark:       | Aaksha               | [Implementing Message Queues in Multithreaded Server](https://github.com/cu-ecen-5013/final-project-aakshajaywant/issues/6#issue-602874512) |
 | Sprint 3  | :red_circle:       | Aaksha               | [Integration of the project](https://github.com/cu-ecen-5013/final-project-aakshajaywant/issues/7#issue-602876208) |
 | Sprint 3  | :heavy_plus_sign:       | Atharv              | [Designing a Logging System on BeagleBone Client with Timestamps](https://github.com/cu-ecen-5013/final-project-atharvdesai1996/issues/9#issue-602902257) |
 | Sprint 3  | :heavy_plus_sign:       | Atharv              | [Implementing Queues & Locking Mechanisms in FreeRTOS](https://github.com/cu-ecen-5013/final-project-atharvdesai1996/issues/10#issue-602924474) |
