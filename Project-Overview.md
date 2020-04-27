@@ -10,7 +10,8 @@ We are using Buildroot Build System.
 # Hardware Platform
 
 1. Beaglebone Black - 2  (One for client and one for server)
-2. TIVA             - 1 or 2  (One/Two clients as per availability of the board)
+2. TIVA C series TM4C1294 Board (Interfaced Temperature sensor and Fingerprint sensor) 
+3. TIVA C series TM4C123G Board (Interfaced Ultrasonic sensor)
 
  [Supported Hardware](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki/Supported-Hardware).
 
@@ -22,16 +23,16 @@ Enabling UART on BeagleBone Black -https://github.com/cu-ecen-5013/buildroot-ass
 # Previously Discussed Content
 1. Aesdsocket server code for developing multithreaded Beaglebone server 
 2. Buildroot 
+3. Socket Programming
 
 # New Content
 We have planned to implement the following tasks:
 1. Server-client socket communication between Beaglebone server and client.
 2. Multithreaded server implementation and UART communication with TIVA client.
-3. TIVA clients interfacing with sensors like Ultrasonic distance sensor (HC-SR04), Gas Leak Sensor (MQ -7), Fingerprint sensor (GT-521F32), Temperature Sensor (TMP - 102)
-   (Any 3 depending on the availability of sensors)
+3. TIVA clients interfacing with sensors like Ultrasonic distance sensor (HC-SR04), Fingerprint sensor (GT-521F32) and Temperature Sensor (TMP - 102)
 4. FreeRTOS on TIVA board to interface sensors
 5. Data Logging system on Beaglebone client 
-
+6.Inter-process communication:Message Queues
 
 # Shared Material
 TIVA FreeRTOS board configuration from Real Time Embedded System Course.
@@ -44,13 +45,18 @@ Application code will be hosted in a repository at https://github.com/cu-ecen-50
 
 Client 3 application code will be hosted at https://github.com/cu-ecen-5013/final-project-ruchaborwankar.git
  
+# Update
+##Motor Replaced by LED in feedback system
+
+Instead of motor which got damaged in testing, led is used to demonstrate the feedback system.Due to lack of time, a replacement for the motor was not possible.
+
 # Group Overview
 
 ## Team project members:
 
 1. Aaksha Jaywant  --> Multithreaded server on Beaglebone, Partial Buildroot setup on a BeagleBone, Sensor interfacing on one TIVA client
 2. Atharv Desai    --> Logging system Client on Beaglebone, Partial Buildroot setup on a BeagleBone, Sensor interfacing on one TIVA client
-3. Rucha Borwankar --> UART communication between TIVA and Beaglebone, FreeRTOS development, Ultrasonic sensor and motor interfacing, implementing feedback system
+3. Rucha Borwankar --> UART communication between TIVA and Beaglebone, FreeRTOS development, Ultrasonic sensor and motor interfacing, implementing a feedback system
 
 # Schedule Page
 [Schedule](https://github.com/cu-ecen-5013/final-project-atharvdesai1996/wiki/Schedule)
