@@ -46,7 +46,7 @@ Application code will be hosted in a repository at https://github.com/cu-ecen-50
 Client 3 application code will be hosted at https://github.com/cu-ecen-5013/final-project-ruchaborwankar.git
  
 # Update
-##Motor Replaced by LED in feedback system
+## Motor Replaced by LED in feedback system
 
 Instead of motor which got damaged in testing, led is used to demonstrate the feedback system.Due to lack of time, a replacement for the motor was not possible.
 
