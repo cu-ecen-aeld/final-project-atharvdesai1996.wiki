@@ -41,5 +41,5 @@ Please use these status icons for the status column:
 | Sprint 3  | :heavy_plus_sign:       | Atharv              | [Developing FreeRTOS Application to handle TMP-102 and Fingerprint Sensor tasks ](https://github.com/cu-ecen-5013/final-project-atharvdesai1996/issues/8#issue-602897621) |
 | Sprint 3  | :heavy_plus_sign:   | Rucha                | [Integration to form client side of TIVA](https://github.com/cu-ecen-5013/final-project-ruchaborwankar/issues/6) |
 | Sprint 3  | :heavy_plus_sign:   | Rucha                | [Integrating of Tiva board with Beaglebone Black](https://github.com/cu-ecen-5013/final-project-ruchaborwankar/issues/5) |
-| Sprint 3  | :heavy_check_mark   | Rucha                | [Sending data to Beaglebone UART](https://github.com/cu-ecen-5013/final-project-ruchaborwankar/issues/7) |
+| Sprint 3  | :heavy_check_mark:  | Rucha                | [Sending data to Beaglebone UART](https://github.com/cu-ecen-5013/final-project-ruchaborwankar/issues/7) |
 
