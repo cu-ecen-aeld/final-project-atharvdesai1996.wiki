@@ -31,14 +31,13 @@ Please use these status icons for the status column:
 | Sprint 2  |  :heavy_check_mark: | Rucha                | [UART communication between Tiva and Beaglebone](https://github.com/cu-ecen-5013/final-project-ruchaborwankar/issues/2#issue-598637992)|
 | Sprint 2  | :heavy_check_mark:  | Rucha                | [Interfacing Ultrasonic Sensor and Motor on Tiva Board](https://github.com/cu-ecen-5013/final-project-ruchaborwankar/issues/3#issue-598659838)|
 | Sprint 2  | :heavy_check_mark:  | Rucha                | [Implementing Message queue FreeRTOS](https://github.com/cu-ecen-5013/final-project-ruchaborwankar/issues/4)|
-| Sprint 3  | :heavy_plus_sign:  | Aaksha               | [Write code for Tiva UART for sending TMP102 data to Beaglebone UART](https://github.com/cu-ecen-5013/final-project-aakshajaywant/issues/8#issue-602886168) |
-| Sprint 3  | :heavy_plus_sign:       | Aaksha               | [Multithreaded server application to receive data from UART](https://github.com/cu-ecen-5013/final-project-aakshajaywant/issues/6#issue-602874512) |
-| Sprint 3  | :heavy_check_mark:       | Aaksha               | [Implementing Message Queues in Multithreaded Server](https://github.com/cu-ecen-5013/final-project-aakshajaywant/issues/9#issue-606778319) |
-| Sprint 3  | :red_circle:       | Aaksha               | [Integration of the project](https://github.com/cu-ecen-5013/final-project-aakshajaywant/issues/7#issue-602876208) |
-| Sprint 3  | :heavy_plus_sign:       | Atharv              | [Designing a Logging System on BeagleBone Client with Timestamps](https://github.com/cu-ecen-5013/final-project-atharvdesai1996/issues/9#issue-602902257) |
-| Sprint 3  | :heavy_plus_sign:       | Atharv              | [Implementing Queues & Locking Mechanisms in FreeRTOS](https://github.com/cu-ecen-5013/final-project-atharvdesai1996/issues/10#issue-602924474) |
+| Sprint 3  | :heavy_check_mark:  | Aaksha               | [Write code for Tiva UART for sending TMP102 data to Beaglebone UART](https://github.com/cu-ecen-5013/final-project-aakshajaywant/issues/8#issue-602886168) |
+| Sprint 3  | :heavy_check_mark:       | Aaksha               | [Multithreaded server application to receive data from UART](https://github.com/cu-ecen-5013/final-project-aakshajaywant/issues/6#issue-602874512) |
+| Sprint 3  | :heavy_check_mark:     | Aaksha               | [Integration of the project](https://github.com/cu-ecen-5013/final-project-aakshajaywant/issues/7#issue-602876208) |
+| Sprint 3  | :heavy_check_mark:       | Atharv              | [Designing a Logging System on BeagleBone Client with Timestamps](https://github.com/cu-ecen-5013/final-project-atharvdesai1996/issues/9#issue-602902257) |
+| Sprint 3  | :heavy_check_mark:       | Atharv              | [Implementing Queues & Locking Mechanisms in FreeRTOS](https://github.com/cu-ecen-5013/final-project-atharvdesai1996/issues/10#issue-602924474) |
 | Sprint 3  | :heavy_check_mark:       | Atharv              | [Integrating Fingerprint and TMP102 projects into FreeRTOS Application Setup Problems and Debugging Strategies](https://github.com/cu-ecen-5013/final-project-atharvdesai1996/issues/11#issue-606870523) |
-| Sprint 3  | :heavy_plus_sign:       | Atharv              | [Developing FreeRTOS Application to handle TMP-102 and Fingerprint Sensor tasks ](https://github.com/cu-ecen-5013/final-project-atharvdesai1996/issues/8#issue-602897621) |
+| Sprint 3  | :heavy_check_mark:       | Atharv              | [Developing FreeRTOS Application to handle TMP-102 and Fingerprint Sensor tasks ](https://github.com/cu-ecen-5013/final-project-atharvdesai1996/issues/8#issue-602897621) |
 | Sprint 3  | :heavy_check_mark:   | Rucha                | [Integration to form client side of TIVA](https://github.com/cu-ecen-5013/final-project-ruchaborwankar/issues/6) |
 | Sprint 3  | :heavy_check_mark:   | Rucha                | [Integrating of Tiva board with Beaglebone Black](https://github.com/cu-ecen-5013/final-project-ruchaborwankar/issues/5) |
 | Sprint 3  | :heavy_check_mark:  | Rucha                | [Sending data to Beaglebone UART](https://github.com/cu-ecen-5013/final-project-ruchaborwankar/issues/7) |
