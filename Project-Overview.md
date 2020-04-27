@@ -31,7 +31,7 @@ We have planned to implement the following tasks:
 2. Multithreaded server implementation and UART communication with TIVA client.
 3. TIVA clients interfacing with sensors like Ultrasonic distance sensor (HC-SR04), Fingerprint sensor (GT-521F32) and Temperature Sensor (TMP - 102)
 4. FreeRTOS on TIVA board to interface sensors
-5. Data Logging system on Beaglebone client 
+5. Data Logging system on Beaglebone client
 6.Inter-process communication:Message Queues
 
 # Shared Material
