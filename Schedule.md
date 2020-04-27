@@ -39,7 +39,7 @@ Please use these status icons for the status column:
 | Sprint 3  | :heavy_plus_sign:       | Atharv              | [Implementing Queues & Locking Mechanisms in FreeRTOS](https://github.com/cu-ecen-5013/final-project-atharvdesai1996/issues/10#issue-602924474) |
 | Sprint 3  | :heavy_check_mark:       | Atharv              | [Integrating Fingerprint and TMP102 projects into FreeRTOS Application Setup Problems and Debugging Strategies](https://github.com/cu-ecen-5013/final-project-atharvdesai1996/issues/11#issue-606870523) |
 | Sprint 3  | :heavy_plus_sign:       | Atharv              | [Developing FreeRTOS Application to handle TMP-102 and Fingerprint Sensor tasks ](https://github.com/cu-ecen-5013/final-project-atharvdesai1996/issues/8#issue-602897621) |
-| Sprint 3  | :heavy_plus_sign:   | Rucha                | [Integration to form client side of TIVA](https://github.com/cu-ecen-5013/final-project-ruchaborwankar/issues/6) |
-| Sprint 3  | :heavy_plus_sign:   | Rucha                | [Integrating of Tiva board with Beaglebone Black](https://github.com/cu-ecen-5013/final-project-ruchaborwankar/issues/5) |
+| Sprint 3  | :heavy_check_mark:   | Rucha                | [Integration to form client side of TIVA](https://github.com/cu-ecen-5013/final-project-ruchaborwankar/issues/6) |
+| Sprint 3  | :heavy_check_mark:   | Rucha                | [Integrating of Tiva board with Beaglebone Black](https://github.com/cu-ecen-5013/final-project-ruchaborwankar/issues/5) |
 | Sprint 3  | :heavy_check_mark:  | Rucha                | [Sending data to Beaglebone UART](https://github.com/cu-ecen-5013/final-project-ruchaborwankar/issues/7) |
 
