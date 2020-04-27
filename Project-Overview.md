@@ -1,6 +1,6 @@
 
 # Overview
-The primary motive of our project 'Secure My Car' is to develop a data acquisition system on the client side ensuring car safety and security and send this acquired data from the two TIVA clients on the Beaglebone Black multithreaded server. The server will receive the sensor data and log this data on the third Beaglebone Black client. The TIVA clients will be interfaced with the Beaglebone server using UART serial communication. The third Beaglebone client handling the data logging system will communicate with Beaglebone server using server-client socket communication. 
+The primary motive of our project 'Secure My Car' is to develop a data acquisition system on the client side ensuring car safety and security. Two TIVA boards are used to interface 3 sensors-Ultrasonic sensor(on TIVA C series 123G board), Fingerprint sensor (GT-521F32) and Temperature Sensor (TMP - 102) (on TIVA C series 1294). After fingerprint recognition, the Tiva boards send the acquired data on the Beaglebone Black multithreaded server using UART communication. The server receives the sensor data and logs this data onto the third Beaglebone Black client. The third Beaglebone client handling the data logging system will communicate with the Beaglebone server using server-client socket communication. 
 
 ![Block Diagram](https://github.com/cu-ecen-5013/final-project-atharvdesai1996/blob/master/Aesd_project/BD.png)
 
@@ -9,9 +9,9 @@ We are using Buildroot Build System.
 
 # Hardware Platform
 
-1. Beaglebone Black - 2  (One for client and one for server)
-2. TIVA C series TM4C1294 Board (Interfaced Temperature sensor and Fingerprint sensor) 
-3. TIVA C series TM4C123G Board (Interfaced Ultrasonic sensor)
+1. Beaglebone Black - 2  (One for the client and one for server)
+2. TIVA C series TM4C1294 Board (used to interface Temperature sensor and Fingerprint sensor) 
+3. TIVA C series TM4C123G Board (used to interface Ultrasonic sensor)
 
  [Supported Hardware](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki/Supported-Hardware).
 
@@ -32,7 +32,7 @@ We have planned to implement the following tasks:
 3. TIVA clients interfacing with sensors like Ultrasonic distance sensor (HC-SR04), Fingerprint sensor (GT-521F32) and Temperature Sensor (TMP - 102)
 4. FreeRTOS on TIVA board to interface sensors
 5. Data Logging system on Beaglebone client
-6. Inter-process communication:Message Queues
+6. Inter-process communication: Message Queues
 
 # Shared Material
 TIVA FreeRTOS board configuration from Real Time Embedded System Course.
@@ -48,7 +48,7 @@ Client 3 application code will be hosted at https://github.com/cu-ecen-5013/fina
 # Update
 ## Motor Replaced by LED in feedback system
 
-Instead of motor which got damaged in testing, led is used to demonstrate the feedback system.Due to lack of time, a replacement for the motor was not possible.
+Instead of the motor which got damaged in testing after sprint 2, a replacement for the motor was not possible so LED is used instead.
 
 # Group Overview
 
