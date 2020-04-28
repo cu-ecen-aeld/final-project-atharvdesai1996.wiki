@@ -19,7 +19,7 @@ This video covers the following aspects of the project:
 # Lessons Learnt
 * I learnt about different network interfaces for communicating between server and client through TCP/IP socket.
 * Learnt how to configure UART port for TIVA TM4C1294XL.
-* I also learnt that inorder to ensure secure UART communication between the boards, the readings received through UART can be differentiated with the help of data packets.
+* I also learnt that inorder to ensure secure UART communication between the boards, the readings received from UART of different boards can be differentiated with the help of data packets.
 * Learnt different ways of testing the code during it's development stage by emulating the project environment. 
 * Implemented locking mechanism inorder to ensure data safety.
 * Buildroot set up for Beaglebone.
