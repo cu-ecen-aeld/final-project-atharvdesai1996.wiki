@@ -1,8 +1,8 @@
-#Overview
+# Overview
 
 This page gives an overview of my contribution to the AESD final project:[Secure my Car](https://github.com/cu-ecen-5013/final-project-atharvdesai1996/wiki/Project-Overview)
 
-#Video Outline
+# Video Outline
 
 The Video demonstrates working of:
 * Tiva client 1 (Fingerprint sensor and Temperature sensor)
@@ -10,7 +10,7 @@ The Video demonstrates working of:
 * Multithreaded server application (Beaglebone Client)using UART communication with TIVA boards
 * Data logging client application (Beaglebone Server)
 
-#Challenges
+# Challenges
 
 The most challenging parts I worked on in this project were:-
 
@@ -18,7 +18,7 @@ The most challenging parts I worked on in this project were:-
 * Learning about the device tree overlay and enabling patches when setting up the UART on Beaglebone Black.
 * Inter-process communication
 
-#Lessons Learned
+# Lessons Learned
 
 * Setting up Buildroot on Beaglebone Black
 * Patch addition to Buildroot on Beaglebone Black for interfacing devices.
