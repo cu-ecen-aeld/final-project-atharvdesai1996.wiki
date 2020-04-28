@@ -41,5 +41,5 @@ Please use these status icons for the status column:
 | Sprint 3  | :heavy_check_mark:   | Rucha                | [Integration to form client side of TIVA](https://github.com/cu-ecen-5013/final-project-ruchaborwankar/issues/6) |
 | Sprint 3  | :heavy_check_mark:   | Rucha                | [Integrating of Tiva board with Beaglebone Black](https://github.com/cu-ecen-5013/final-project-ruchaborwankar/issues/5) |
 | Sprint 3  | :heavy_check_mark:  | Rucha                | [Sending data to Beaglebone UART](https://github.com/cu-ecen-5013/final-project-ruchaborwankar/issues/7) |
-| Future Task | :heavy_plus_sign:   | Aaksha,Atharv and Rucha | [Validation and Testing](https://github.com/cu-ecen-5013/final-project-atharvdesai1996/issues/12) |
+| Future Task | :heavy_check_mark:   | Aaksha,Atharv and Rucha | [Validation and Testing](https://github.com/cu-ecen-5013/final-project-atharvdesai1996/issues/12) |
 
