@@ -40,7 +40,8 @@ TIVA FreeRTOS board configuration from Real Time Embedded System Course.
 # Source Code Organization
 
 Buildroot Repository will be hosted at https://github.com/cu-ecen-5013/final-project-aakshajaywant.git
-
+(We are manually running our server and client application. Hence no init scripts were needed. Therefore we do not have two different repositories for server and the client)
+ 
 Application code will be hosted in a repository at https://github.com/cu-ecen-5013/final-project-atharvdesai1996.git
 
 Client 3 application code will be hosted at https://github.com/cu-ecen-5013/final-project-ruchaborwankar.git
