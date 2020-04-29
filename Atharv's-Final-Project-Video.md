@@ -8,7 +8,6 @@
 
 ### # Demo Video Outline
 
-See [video](https://drive.google.com/file/d/11cK_nFtWrPDujW3cumuaW-U_4qPc-yLk/view?usp=sharing) 
 The video explains the functionality of the tasks accomplished by Atharv in this project 
 1) Buildroot Environment Setup for BeagleBone Client.
 2) Fingerprint Sensor GT521F32 Interfacing with the Tiva TM4C1294XL Client 1 and Configuring UART3 for it
