@@ -2,7 +2,7 @@
 This Wiki page contains the Aaksha's Contribution to the project SECURE MY CAR along with Demo Video.
 
 # Demo Video Outline
-
+[See Video](https://drive.google.com/file/d/1VLpkXZvS-K3ONVVzwZCkDyDg5YVxZJtO/view?usp=sharing)
 This video covers the following aspects of the project:
 * Buildroot set up for Beaglebone Black
 * Interfacing temperature sensor TMP102 with the TIVA TM4C1294XL Client 1
