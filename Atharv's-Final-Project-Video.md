@@ -8,7 +8,8 @@
 
 ### # Demo Video Outline
 
-The video <https://drive.google.com/file/d/11cK_nFtWrPDujW3cumuaW-U_4qPc-yLk/view?usp=sharing> explains the functionality of the tasks accomplished by Atharv in this project 
+See [video](https://drive.google.com/file/d/11cK_nFtWrPDujW3cumuaW-U_4qPc-yLk/view?usp=sharing) 
+The video explains the functionality of the tasks accomplished by Atharv in this project 
 1) Buildroot Environment Setup for BeagleBone Client.
 2) Fingerprint Sensor GT521F32 Interfacing with the Tiva TM4C1294XL Client 1 and Configuring UART3 for it
 2) Writing a FreeRTOS Application for interacing and integrating TMP102 sensor and Fingerprint sensor to send data to BeagleBone Server
