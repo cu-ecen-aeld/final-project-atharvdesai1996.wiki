@@ -3,7 +3,7 @@
 This page gives an overview of my contribution to the AESD final project:[Secure my Car](https://github.com/cu-ecen-5013/final-project-atharvdesai1996/wiki/Project-Overview)
 
 # Video Outline
-
+[See video](https://drive.google.com/file/d/1WCSUZky4OJa5t0SUnzam6W4VJRSXFN7J/view?usp=sharing)
 The Video demonstrates working of:
 * Ultrasonic sensor with feedback system(motor interfaced)
 * UART communication between TIVA and Beaglebone boards
