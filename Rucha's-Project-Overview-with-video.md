@@ -5,10 +5,9 @@ This page gives an overview of my contribution to the AESD final project:[Secure
 # Video Outline
 
 The Video demonstrates working of:
-* Tiva client 1 (Fingerprint sensor and Temperature sensor)
-* Tiva client 2 (Ultrasonic sensor with feedback system)
-* Multithreaded server application (Beaglebone Client)using UART communication with TIVA boards
-* Data logging client application (Beaglebone Server)
+* Ultrasonic sensor with feedback system(motor interfaced)
+* UART communication between TIVA and Beaglebone boards
+* FreeRTOS-Implementation of Message Queues
 
 # Challenges
 
